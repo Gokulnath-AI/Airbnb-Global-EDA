@@ -1,0 +1,16 @@
+# All data stays local; only the folder placeholders are tracked
+data/**
+!data/**/
+!data/**/.gitkeep
+
+# Secrets
+kaggle.json
+access_token
+.env
+
+# Jupyter and Python clutter
+.ipynb_checkpoints/
+__pycache__/
+venv/
+.venv/
+.DS_Store

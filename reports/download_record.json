@@ -1,0 +1,11 @@
+{
+  "dataset": "ashishjangra27/airbnb-dataset",
+  "downloaded_at": "2026-12-25T11:30:10+05:30",
+  "files": [
+    {
+      "file": "airbnb.csv",
+      "size_bytes": 16181640,
+      "sha256": "5a16d43ff5ad7dc213618b1b834252fc4677acfbf3860dde888a791ee5bd7a23"
+    }
+  ]
+}
